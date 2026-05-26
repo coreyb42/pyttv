@@ -5,3 +5,5 @@ generated/
 !generated/.gitkeep
 src
 persistence/*.pt
+.DS_Store
+config/play-*.yaml
